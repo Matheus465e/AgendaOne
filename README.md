@@ -22,8 +22,8 @@ A plataforma permite que o responsável pelo estabelecimento gerencie seus servi
 
 ## 2. Integrantes
 
-- **Matheus Batista Negreiros**
-- **Izabelle Silva Castro dos Anjos**
+- **Matheus Batista Negreiros**N°36
+- **Izabelle Silva Castro dos Anjos** N°20
 
 ## 3. Tecnologias Utilizadas
 
@@ -64,7 +64,7 @@ Também é necessário que o PHP tenha as extensões utilizadas pelo Laravel e p
 Abra o terminal e execute:
 
 ```bash
-git clone URL_DO_REPOSITORIO
+git clone https://github.com/Matheus465e/AgendaOne
 ```
 
 Entre na pasta do projeto:
